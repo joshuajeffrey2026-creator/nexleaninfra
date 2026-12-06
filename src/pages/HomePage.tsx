@@ -446,11 +446,24 @@ export function HomePage({ onNavigate, onOpenInquiry, onOpenSpec }: HomePageProp
                 }
                 className="h-full text-left flex flex-col bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden hover:border-light-outline transition-colors duration-150 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
               >
-                <div className="h-44 w-full bg-light-surface-container-low border-b border-light-outline-variant flex flex-col items-center justify-center gap-2 text-light-on-surface-variant">
-                  <span className="material-symbols-outlined text-display-md" aria-hidden="true">
-                    person
-                  </span>
-                  <span className="font-label text-label-sm text-light-on-surface-variant">{member.initials}</span>
+                <div className="h-44 w-full bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-center p-4">
+                  {member.photo ? (
+                    <div className="w-28 h-28 rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shrink-0">
+                      <ResilientImage
+                        src={member.photo}
+                        alt={`${member.name} — ${member.role}`}
+                        fallbackLabel={member.initials}
+                        className={`w-full h-full block ${member.photoClass ?? 'object-cover object-top'}`}
+                      />
+                    </div>
+                  ) : (
+                    <div className="w-28 h-28 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest flex flex-col items-center justify-center gap-1.5 text-light-on-surface-variant shrink-0">
+                      <span className="material-symbols-outlined text-display-md" aria-hidden="true">
+                        person
+                      </span>
+                      <span className="font-label text-label-sm text-light-on-surface-variant">{member.initials}</span>
+                    </div>
+                  )}
                 </div>
                 <div className="p-5 flex flex-col gap-2 flex-1 w-full">
                   <div>

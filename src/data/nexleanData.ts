@@ -54,6 +54,8 @@ export interface TeamMember {
   role: string;
   focus: string;
   bio: string;
+  photo?: string;
+  photoClass?: string;
 }
 
 export interface MaterialLever {
@@ -326,6 +328,8 @@ export const EXECUTIVE_TEAM: TeamMember[] = [
     role: 'Chief Executive Officer',
     focus: 'Vision and strategic direction',
     bio: 'Leads corporate strategy, institutional partnerships, and long-term infrastructure commercialisation across civic and industrial sectors.',
+    photo: assetUrl('src/assets/images/joshua_jeffrey.jpeg'),
+    photoClass: 'object-cover object-[50%_30%]',
   },
   {
     id: 'shravan-tp',
@@ -342,6 +346,8 @@ export const EXECUTIVE_TEAM: TeamMember[] = [
     role: 'Chief Operating Officer',
     focus: 'Lean construction and project delivery',
     bio: 'Oversees Last Planner System governance, off-site print cell throughput, logistics sequencing, and field assembly operations.',
+    photo: assetUrl('src/assets/images/amithaa_b.jpeg'),
+    photoClass: 'object-cover object-[44%_36%] scale-125 origin-[44%_38%]',
   },
   {
     id: 'a-sahitya',
@@ -358,6 +364,8 @@ export const EXECUTIVE_TEAM: TeamMember[] = [
     role: 'Chief Financial Officer',
     focus: 'Finance and commercial strategy',
     bio: 'Manages capital allocation, project cost adherence frameworks, and commercial structuring for public-private infrastructure delivery.',
+    photo: assetUrl('src/assets/images/ph_sivanand.jpeg'),
+    photoClass: 'object-cover object-[49%_54%] scale-[1.85] origin-[49%_53%]',
   },
 ];
 

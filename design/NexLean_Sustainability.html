@@ -1,0 +1,579 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainability — NexLean Infrastructure Private Limited</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="879eb9dc46a82187===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000913',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14212D',
+        'light-on-primary-container': '#7B8998',
+        'light-secondary': '#006D30',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#92F5A4',
+        'light-on-secondary-container': '#007233',
+        'light-tertiary': '#110400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#2E1B0E',
+        'light-on-tertiary-container': '#9F816F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#151C27',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D3DAEA',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFE',
+        'light-surface-container-high': '#E2E8F8',
+        'light-surface-container-highest': '#DCE2F3',
+        'light-on-surface': '#151C27',
+        'light-surface-variant': '#E0E2E8',
+        'light-on-surface-variant': '#44474B',
+        'light-outline': '#74777C',
+        'light-outline-variant': '#C4C6CC',
+        'light-inverse-surface': '#2A313D',
+        'light-inverse-on-surface': '#EBF1FF',
+        'light-inverse-primary': '#BAC8D8',
+        'dark-primary': '#BAC8D8',
+        'dark-on-primary': '#25323E',
+        'dark-primary-container': '#14212D',
+        'dark-on-primary-container': '#7B8998',
+        'dark-secondary': '#79DB8D',
+        'dark-on-secondary': '#003916',
+        'dark-secondary-container': '#007635',
+        'dark-on-secondary-container': '#97FAA8',
+        'dark-tertiary': '#E2C0AB',
+        'dark-on-tertiary': '#412C1E',
+        'dark-tertiary-container': '#2E1B0E',
+        'dark-on-tertiary-container': '#9F816F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C141F',
+        'dark-on-background': '#DCE2F3',
+        'dark-surface': '#0C141F',
+        'dark-surface-dim': '#0C141F',
+        'dark-surface-bright': '#323946',
+        'dark-surface-container-lowest': '#070E19',
+        'dark-surface-container-low': '#151C27',
+        'dark-surface-container': '#19202B',
+        'dark-surface-container-high': '#232A36',
+        'dark-surface-container-highest': '#2E3541',
+        'dark-on-surface': '#DCE2F3',
+        'dark-surface-variant': '#44474B',
+        'dark-on-surface-variant': '#C4C6CC',
+        'dark-outline': '#8E9196',
+        'dark-outline-variant': '#44474B',
+        'dark-inverse-surface': '#DCE2F3',
+        'dark-inverse-on-surface': '#2A313D',
+        'dark-inverse-primary': '#53606E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(196, 198, 204, 0.28) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(196, 198, 204, 0.28) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .blueprint-grid-dark {
+      background-image:
+        linear-gradient(to right, rgba(123, 137, 152, 0.14) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(123, 137, 152, 0.14) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Sticky Navigation Bar (Shell Parity) -->
+    <header class="sticky top-0 z-50 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="../homepage/NexleanHomepage.html#top" class="flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <svg class="w-9 h-9 text-light-primary shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2"></rect>
+            <path d="M9 26V10L20 22V10" stroke="currentColor" stroke-width="2.25" stroke-linecap="square" stroke-linejoin="miter"></path>
+            <path d="M24 14H28M24 18H28M24 22H28" stroke="#006D30" stroke-width="2.25" stroke-linecap="square"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-light-primary tracking-tight leading-none" data-design-text-token="title-lg">NexLean</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tracking-wider uppercase leading-none mt-1" data-design-text-token="label-md">Infrastructure</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../homepage/NexleanHomepage.html#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">About</a>
+          <a href="../homepage/NexleanHomepage.html#services" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Services</a>
+          <a href="../homepage/NexleanHomepage.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Projects</a>
+          <a href="../homepage/NexleanHomepage.html#technology" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Technology</a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-light-secondary border-b-2 border-light-secondary pb-0.5 transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Sustainability</a>
+          <a href="../homepage/NexleanHomepage.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Team</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">Get in Touch</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-4">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-3">
+          <a href="../homepage/NexleanHomepage.html#about" class="font-label text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">About</a>
+          <a href="../homepage/NexleanHomepage.html#services" class="font-label text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Services</a>
+          <a href="../homepage/NexleanHomepage.html#projects" class="font-label text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Projects</a>
+          <a href="../homepage/NexleanHomepage.html#technology" class="font-label text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Technology</a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-light-secondary py-1" data-design-text-token="label-lg">Sustainability</a>
+          <a href="../homepage/NexleanHomepage.html#team" class="font-label text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Team</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Contact</a>
+          <a href="#contact" class="mt-2 inline-flex items-center justify-center px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg" data-design-text-token="label-lg">Get in Touch</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. Sustainability Hero Section -->
+      <section class="blueprint-grid border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-16 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-6">
+              <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-sm bg-light-surface-container-lowest border border-light-secondary">
+                <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Low-Carbon Infrastructure</span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">Low-carbon concrete and measurable embodied-carbon performance</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Combining alternative binder formulations, parametric material reduction, and structured life-cycle assessment to lower the environmental impact of 3D-printed infrastructure.</p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <!-- COMPONENT: button-accent -->
+                <a href="#lca" data-component-id="button-accent" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-opacity duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Explore LCA Framework</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#tracking" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Carbon Tracking</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-3">
+                <div class="relative rounded overflow-hidden border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtpeAYZA_S3F_KOPmJ4I9nmWvtKSHpCLSwhsVsYGcgFMU_iLaUmAHc6zjPosk3Jqv69qN66TAlM8kuB0lDLAQl4re67l87zfE9hON_wKCmBp57nKcsOdsm8FyOtuQQlbUrWD8Ta06eTXJqXAcvf8hu4op0W-BRsQ1k8EU0nCNVgq_jSRv5GDcSn2fzduavqVmjyZqEDo20Xld2nTqWMwDH3kZCLoK7jtKHevzD8rXTLDUsciFK1JX8qAoC6dHFYsuj6TEQ-7s3FVKkk8I" alt="3D-printed low-carbon concrete sample beside supplementary cementitious binder materials" class="w-full h-80 lg:h-96 object-cover block" data-stitch-original-src="f56e38e2678d8d21===../../images/sustainability_low_carbon_concrete.jpg">
+                </div>
+                <div class="pt-3 px-1 flex items-center justify-between gap-4">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">LOW-CARBON MIX FORMULATION</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">ALTERNATIVE BINDERS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Low-Carbon Concrete & Material Strategy -->
+      <section id="materials" class="bg-light-surface py-16 lg:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Material Decarbonisation</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-primary text-balance" data-design-text-token="display-md">Three levers for lower-carbon concrete structures</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Addressing embodied emissions at the binder, geometry, and fabrication stages simultaneously.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Lever 1 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-6">
+              <div class="flex flex-col gap-5">
+                <div class="flex items-center justify-between">
+                  <div class="w-11 h-11 rounded bg-light-surface-container-low border border-light-secondary flex items-center justify-center text-light-secondary">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">science</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">01</span>
+                </div>
+                <header class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Alternative Binder Systems</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Reduced-clinker formulations incorporating supplementary cementitious materials calibrated for robotic pumpability and early-age buildability.</p>
+                </header>
+              </div>
+              <div class="pt-4 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">LOW-CLINKER · SCM BLENDS</span>
+              </div>
+            </article>
+
+            <!-- Lever 2 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-6">
+              <div class="flex flex-col gap-5">
+                <div class="flex items-center justify-between">
+                  <div class="w-11 h-11 rounded bg-light-surface-container-low border border-light-secondary flex items-center justify-center text-light-secondary">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">deployed_code</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">02</span>
+                </div>
+                <header class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Parametric Material Reduction</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Structural topology and ribbed hollow-core print paths place concrete only where load paths require it, reducing total material volume.</p>
+                </header>
+              </div>
+              <div class="pt-4 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">TOPOLOGY · HOLLOW-CORE</span>
+              </div>
+            </article>
+
+            <!-- Lever 3 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-6">
+              <div class="flex flex-col gap-5">
+                <div class="flex items-center justify-between">
+                  <div class="w-11 h-11 rounded bg-light-surface-container-low border border-light-secondary flex items-center justify-center text-light-secondary">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">recycling</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">03</span>
+                </div>
+                <header class="flex flex-col gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Zero-Formwork Fabrication</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Direct additive extrusion eliminates single-use timber and steel shuttering waste across custom urban and drainage profiles.</p>
+                </header>
+              </div>
+              <div class="pt-4 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">NO SHUTTERING · MINIMAL WASTE</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Life-Cycle Assessment (LCA) Framework -->
+      <section id="lca" class="bg-light-surface-container-low py-16 lg:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="flex flex-col gap-3 max-w-2xl mb-12">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Life-Cycle Assessment</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-primary text-balance" data-design-text-token="display-md">Full-boundary LCA across every project stage</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <!-- Stage A1-A3 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Modules A1–A3</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Product Stage</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Raw material extraction, alternative binder sourcing, batching energy, and mix-level carbon intensity.</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">CRADLE TO GATE</span>
+              </div>
+            </article>
+
+            <!-- Stage A4-A5 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Modules A4–A5</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Construction Process</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Robotic printing energy, off-site transport logistics, Lean sequencing, and on-site installation waste.</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">GATE TO SITE</span>
+              </div>
+            </article>
+
+            <!-- Stage B1-B7 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Modules B1–B7</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Use &amp; Durability</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Service-life performance, maintenance intervals, and environmental exposure resilience of printed elements.</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">DESIGN SERVICE LIFE</span>
+              </div>
+            </article>
+
+            <!-- Stage C1-C4 -->
+            <article class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+              <div class="flex flex-col gap-3">
+                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Modules C1–C4</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">End-of-Life &amp; Recovery</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Modular disassembly, crushed aggregate recovery, and circular reuse pathways for precast-style units.</p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">CIRCULARITY</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Embodied-Carbon Tracking -->
+      <section id="tracking" class="bg-light-surface py-16 lg:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-5 flex flex-col gap-4">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Embodied-Carbon Tracking</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-primary text-balance" data-design-text-token="display-md">Measured kgCO2e from mix batch to site handover</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Every printed component is logged against its BIM volume, batch mix formulation, and Lean production plan so embodied carbon is verified rather than estimated.
+              </p>
+              <p class="font-body text-body-sm text-light-on-surface-variant border-l-2 border-light-secondary pl-4 text-pretty" data-design-text-token="body-sm">
+                Eliminating rework and over-ordering through the Last Planner System directly prevents wasted concrete batches and avoidable emissions.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+              <!-- Tracking Tile 1 -->
+              <article data-component-id="card-metric" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-headline-sm text-light-secondary" aria-hidden="true">co2</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">kgCO2e / m³</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mix Carbon Intensity</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tracked per binder formulation and aggregate blend.</p>
+                </div>
+              </article>
+
+              <!-- Tracking Tile 2 -->
+              <article data-component-id="card-metric" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-headline-sm text-light-secondary" aria-hidden="true">view_in_ar</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">kgCO2e / unit</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Component Footprint</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Linked to BIM geometry and printed layer mass.</p>
+                </div>
+              </article>
+
+              <!-- Tracking Tile 3 -->
+              <article data-component-id="card-metric" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-headline-sm text-light-secondary" aria-hidden="true">scale</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">NET RATIO</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Material Efficiency</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Comparison of batched volume versus placed structural mass.</p>
+                </div>
+              </article>
+
+              <!-- Tracking Tile 4 -->
+              <article data-component-id="card-metric" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4">
+                <div class="flex items-center justify-between">
+                  <span class="material-symbols-outlined text-headline-sm text-light-secondary" aria-hidden="true">fact_check</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">PPC &amp; QA</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Rework Carbon Control</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pre-print digital twins prevent on-site demolition waste.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Call-to-Action Banner -->
+      <section id="contact" class="bg-light-primary-container text-light-on-primary blueprint-grid-dark py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-label text-label-sm text-dark-secondary uppercase tracking-wider" data-design-text-token="label-sm">Partner With NexLean</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-primary text-balance" data-design-text-token="display-md">Let&#39;s build smarter, leaner and greener together</h2>
+            </div>
+
+            <div class="shrink-0">
+              <!-- COMPONENT: button-accent -->
+              <a href="mailto:contact@nexlean-infra.com" data-component-id="button-accent" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary transition-opacity duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Contact Us</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer (Shell Parity) -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-14">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-dark-outline-variant">
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <svg class="w-8 h-8 text-light-on-primary shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <rect x="2" y="2" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2"></rect>
+                <path d="M9 26V10L20 22V10" stroke="currentColor" stroke-width="2.25" stroke-linecap="square" stroke-linejoin="miter"></path>
+                <path d="M24 14H28M24 18H28M24 22H28" stroke="#79DB8D" stroke-width="2.25" stroke-linecap="square"></path>
+              </svg>
+              <span class="font-display text-title-lg text-light-on-primary" data-design-text-token="title-lg">NexLean Infrastructure Private Limited</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-primary-container max-w-sm text-pretty" data-design-text-token="body-sm">
+              Technology-led construction specialising in 3D concrete printing, Lean Construction delivery, and low-carbon infrastructure.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 class="font-label text-label-sm text-light-on-primary-container uppercase tracking-wider" data-design-text-token="label-sm">Quick Links</h3>
+            <ul class="grid grid-cols-2 gap-y-2 gap-x-4">
+              <li><a href="../homepage/NexleanHomepage.html#about" class="font-body text-body-sm text-light-on-primary hover:text-dark-secondary transition-colors" data-design-text-token="body-sm">About</a></li>
+              <li><a href="../homepage/NexleanHomepage.html#services" class="font-body text-body-sm text-light-on-primary hover:text-dark-secondary transition-colors" data-design-text-token="body-sm">Services</a></li>
+              <li><a href="../homepage/NexleanHomepage.html#projects" class="font-body text-body-sm text-light-on-primary hover:text-dark-secondary transition-colors" data-design-text-token="body-sm">Projects</a></li>
+              <li><a href="../homepage/NexleanHomepage.html#technology" class="font-body text-body-sm text-light-on-primary hover:text-dark-secondary transition-colors" data-design-text-token="body-sm">Technology</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-dark-secondary" data-design-text-token="body-sm">Sustainability</a></li>
+              <li><a href="../homepage/NexleanHomepage.html#team" class="font-body text-body-sm text-light-on-primary hover:text-dark-secondary transition-colors" data-design-text-token="body-sm">Team</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <h3 class="font-label text-label-sm text-light-on-primary-container uppercase tracking-wider" data-design-text-token="label-sm">Contact</h3>
+            <div class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-primary">
+              <p data-design-text-token="body-sm">Registered Office: [Address Placeholder]</p>
+              <p data-design-text-token="body-sm">Email: contact@nexlean-infra.com</p>
+              <p data-design-text-token="body-sm">Phone: [+91 000 000 0000]</p>
+            </div>
+            <div class="flex items-center gap-3 pt-2">
+              <a href="#contact" aria-label="NexLean on LinkedIn" class="w-9 h-9 rounded border border-dark-outline-variant flex items-center justify-center text-light-on-primary hover:border-dark-secondary hover:text-dark-secondary transition-colors">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="NexLean on X" class="w-9 h-9 rounded border border-dark-outline-variant flex items-center justify-center text-light-on-primary hover:border-dark-secondary hover:text-dark-secondary transition-colors">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+              </a>
+              <a href="#contact" aria-label="NexLean on YouTube" class="w-9 h-9 rounded border border-dark-outline-variant flex items-center justify-center text-light-on-primary hover:border-dark-secondary hover:text-dark-secondary transition-colors">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">© 2026 NexLean Infrastructure Private Limited. All rights reserved.</p>
+          <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">DESIGN DIGITALLY | BUILD ADDITIVELY | DELIVER LEANER</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          if (isHidden) {
+            menu.classList.remove('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

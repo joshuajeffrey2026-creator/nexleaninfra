@@ -1,0 +1,6 @@
+{
+  "name": "NexLean Infrastructure",
+  "description": "Integrating 3D concrete printing, digital engineering, Lean Construction, and low-carbon materials to deliver sustainable infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
